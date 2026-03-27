@@ -1,45 +1,67 @@
 # Godot Tactical RPG Framework
 
 A production-minded tactical RPG gameplay framework for Godot,  
-designed to help serious developers build scalable grid-based combat systems  
-and maintain clean gameplay architecture as projects grow.
+focused on building scalable grid-based combat systems with clean architecture.
 
-This repository serves as a public introduction to the framework and the related course ecosystem.
+---
+
+## ▶ Play the demo
+
+👉 https://godotlabs.itch.io/tactical-rpg-framework-demo-godot  
+(Runs in browser)
+
+---
+
+## What this is
+
+This is not a full game, but a system-focused framework.
+
+It demonstrates a complete tactical combat loop, including:
+
+- turn-based grid movement  
+- multiple unit types (melee / ranged / AoE)  
+- enemy turns  
+- win-state driven battles  
+
+The goal is to provide a stable foundation that can scale as your project grows.
+
+---
 
 ## Why this exists
 
-Most tactical RPG tutorials focus on getting a prototype working.
+Most tactical RPG tutorials stop at getting a prototype working.
 
 This framework focuses on:
 
-- gameplay system boundaries  
+- clear gameplay system boundaries  
 - runtime authority and state flow  
 - extensible combat resolution pipelines  
-- scalable grid and spatial legality rules  
+- centralized spatial legality rules  
 - AI intent generation instead of shortcut logic  
 
 The goal is not just to “make it work”,  
-but to design systems that can survive real project complexity.
+but to build systems that remain maintainable over time.
 
-## What the full product includes
+---
 
-The complete Tactical RPG Build Course provides:
+## Full course
+
+The complete Tactical RPG Build Course includes:
 
 - full production-style source code  
 - structured step-by-step build documentation  
-- architectural explanations for key gameplay systems  
-- guided implementation flow suitable for indie teams  
+- deeper architectural explanations  
+
+👉 https://godotlabs.com
+
+---
 
 ## Who this is for
 
-- Godot developers with basic experience  
-- indie game creators building tactical / grid-based combat games  
-- developers who want long-term system clarity rather than short-term hacks  
+- Godot developers with some experience  
+- indie devs building tactical / grid-based combat games  
+- developers who care about long-term system design  
 
-## Learn More
+---
 
-Full course details:  
-👉 https://godotlabs.com
-
-If this framework direction looks interesting,  
-consider ⭐ starring the repository.
+If this direction looks useful, feel free to ⭐ the repo.
