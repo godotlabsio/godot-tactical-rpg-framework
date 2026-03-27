@@ -8,15 +8,15 @@ focused on building scalable grid-based combat systems with clean architecture.
 ## ▶ Play the demo
 
 👉 https://godotlabs.itch.io/tactical-rpg-framework-demo-godot  
-(Runs in browser)
+Runs in browser — no install needed.
 
 ---
 
 ## What this is
 
-This is not a full game, but a system-focused framework.
+A system-focused tactical RPG framework demo.
 
-It demonstrates a complete tactical combat loop, including:
+This is not a full game, but a framework designed to demonstrate...
 
 - turn-based grid movement  
 - multiple unit types (melee / ranged / AoE)  
