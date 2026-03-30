@@ -5,6 +5,8 @@ focused on building scalable grid-based combat systems with clean architecture.
 
 ---
 
+![Demo Overview](/assets/screenshots/demo-overview.gif)
+
 ## ▶ Play the demo
 
 👉 https://godotlabs.itch.io/tactical-rpg-framework-demo-godot  
